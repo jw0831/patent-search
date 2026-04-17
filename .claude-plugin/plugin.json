@@ -1,0 +1,40 @@
+{
+  "name": "patent-search",
+  "version": "0.1.0",
+  "description": "Patent search skill for Claude Code — built for IP/patent departments. Indexes KIPRIS Plus (Korea), USPTO PatentsView + Open Data Portal (US), EPO OPS / Espacenet (Europe + DOCDB family), WIPO PATENTSCOPE (PCT), Google Patents + BigQuery public datasets, The Lens (patent-literature bridge), Korean law.go.kr Open API, plus Phase 3 playbooks for commercial DBs (WIPS, Keywert, Derwent, PatSnap). Includes a CPC/IPC map specialized for lithium-ion batteries, solid-state electrolytes, cathode/anode materials, and chemistry domains.",
+  "author": {
+    "name": "jw0831",
+    "url": "https://github.com/jw0831"
+  },
+  "homepage": "https://github.com/jw0831/patent-search",
+  "repository": "https://github.com/jw0831/patent-search",
+  "license": "MIT",
+  "keywords": [
+    "patent",
+    "intellectual-property",
+    "ip",
+    "prior-art",
+    "kipris",
+    "uspto",
+    "patentsview",
+    "google-patents",
+    "espacenet",
+    "epo",
+    "wipo",
+    "patentscope",
+    "wips",
+    "keywert",
+    "derwent",
+    "patsnap",
+    "the-lens",
+    "cpc",
+    "ipc",
+    "lithium-battery",
+    "solid-state-battery",
+    "chemistry",
+    "law-go-kr",
+    "korean-law",
+    "claude-code",
+    "skill"
+  ]
+}
